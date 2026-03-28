@@ -1,0 +1,4 @@
+package az.edu.itbrains.eats.controllers;
+
+public class AdminController {
+}
