@@ -1,5 +1,7 @@
 # Eats — Restaurant Management Platform
 
+[![CI](https://github.com/AbiyevNurlan/Eats/actions/workflows/ci.yml/badge.svg)](https://github.com/AbiyevNurlan/Eats/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 A full-stack restaurant management web application built with **Spring Boot 3.5.4** and **Java 21**. The platform serves two distinct audiences: a polished customer-facing frontend for browsing menus, making reservations, and reading blog posts, and a protected admin dashboard for complete back-office management of the restaurant's operations.
 
 ---
